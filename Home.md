@@ -1,7 +1,7 @@
 ### Belong To
 
 When used alone, belongs_to produces a one-directional, one-to-one connection. 
-A belongs_to association sets up a connection with another model, such that each instance of the declaring model "belongs to" one instance of the other model. For example, if the association includes authors and books where each book can be assigned to exactly one author.
+A belongs_to association sets up a connection with another model, such that each instance of the declaring model "belongs to" one instance of the other model. For example, an association that includes authors and books where each book can be assigned to exactly one author.
   
 **rails g migration CreateBooks** 
 
