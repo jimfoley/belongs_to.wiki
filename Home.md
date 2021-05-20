@@ -24,7 +24,7 @@ A belongs_to association sets up a connection with another model, such that each
     end
 
 ***
-
+**rails db:migrate**  
     create_table "authors", force: :cascade do |t|
       t.string "name"
       t.datetime "created_at", precision: 6, null: false
@@ -39,8 +39,6 @@ A belongs_to association sets up a connection with another model, such that each
       t.datetime "updated_at", precision: 6, null: false
       t.index ["author_id"], name: "index_books_on_author_id"
     end
-
-**rails db:migrate**
 
 a = Author.create(name: 'Jim Foley')                    
 Book.create(name: 'Gone With The Wind', author: a)  
