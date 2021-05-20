@@ -24,7 +24,8 @@ A belongs_to association sets up a connection with another model, such that each
     end
 
 ***
-**rails db:migrate**  
+**rails db:migrate**
+
     create_table "authors", force: :cascade do |t|
       t.string "name"
       t.datetime "created_at", precision: 6, null: false
