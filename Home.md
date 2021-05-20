@@ -42,7 +42,7 @@ A belongs_to association sets up a connection with another model, such that each
 
 **rails db:migrate**
 
-a = Author.create(name: 'Jim Foley') <br />                           
+a = Author.create(name: 'Jim Foley') <br />                   
 Book.create(name: 'Gone With The Wind', author: a)
 Book.first.author
 Book.first.author.name
