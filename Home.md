@@ -29,6 +29,8 @@ A belongs_to association sets up a connection with another model, such that each
       t.datetime "updated_at", precision: 6, null: false
     end
 
+    # adding belongs_to creates field "author_id" and adds it's index too
+    # the "belongs_to" still has to be explicitly added to the book model
     create_table "books", force: :cascade do |t|
       t.bigint "author_id"
       t.string "name"
