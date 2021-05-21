@@ -5,7 +5,7 @@ A belongs_to association sets up a connection with another model, such that each
   
 **rails g migration CreateBooks** 
 
-    class CreateBooks < ActiveRecord::Migration[6.0]
+    class CreateBooks < ActiveRecord::Migration[6.1]
       def change
         create_table :authors do |t|
           t.string :name
